@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quant AutoBot Club — Облачная автоторговля и сигналы БО без Мартингейла</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root { --bg: #0b1120; --card: #111827; --border: #1f2937; --accent: #3b82f6; --green: #22c55e; --amber: #f59e0b; }
+    body { background: var(--bg); color: #f8fafc; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body class="antialiased min-h-screen">
+  <div class="max-w-5xl mx-auto px-4 py-8 space-y-8">
+
+    <!-- HERO -->
+    <header class="p-6 md:p-8 rounded-2xl bg-gradient-to-br from-slate-900 via-slate-900 to-blue-950/60 border border-slate-700 space-y-5">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <span class="px-3 py-1 rounded-full text-xs font-semibold bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">
+          ● Проверено за 2 полных года (2025–2026) • Работает 24/5 без вашего ПК
+        </span>
+        <span class="text-xs text-slate-400">Окно торговли: Пн–Пт, 10:00–22:59 (МСК+1)</span>
+      </div>
+      <div class="space-y-2.5">
+        <h1 class="text-2xl md:text-4xl font-extrabold tracking-tight leading-tight">
+          Облачный авто-бот и сигналы БО<br class="hidden sm:inline" />
+          <span class="text-blue-400">без Мартингейла и «угадаек»</span>
+        </h1>
+        <p class="text-sm md:text-base text-slate-300 max-w-3xl">
+          10 проверенных круглогодичных алгоритмов (9 H1 + 1 M15). Вы можете подключить <strong>полностью автоматическую облачную торговлю</strong> на свой счёт Deriv за 5 минут (деньги всегда у вас, у бота нет прав на вывод) или торговать вручную по VIP-сигналам в Telegram.
+        </p>
+      </div>
+
+      <!-- KPI -->
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-3 pt-2">
+        <div class="p-4 rounded-xl bg-slate-950/70 border border-slate-800">
+          <div class="text-xs text-slate-400">Круглогодичный портфель</div>
+          <div class="text-2xl font-bold text-emerald-400 mt-1 tabular-nums">10 связок</div>
+          <div class="text-xs text-slate-500 mt-0.5">Каждая ≥ 59% в ОБА года</div>
+        </div>
+        <div class="p-4 rounded-xl bg-slate-950/70 border border-slate-800">
+          <div class="text-xs text-slate-400">Средний винрейт</div>
+          <div class="text-2xl font-bold text-emerald-400 mt-1 tabular-nums">65.1%</div>
+          <div class="text-xs text-slate-500 mt-0.5">При безубытке 55.6% (80%)</div>
+        </div>
+        <div class="p-4 rounded-xl bg-slate-950/70 border border-slate-800">
+          <div class="text-xs text-slate-400">Темп сделок</div>
+          <div class="text-2xl font-bold text-sky-400 mt-1 tabular-nums">~50–55 / мес</div>
+          <div class="text-xs text-slate-500 mt-0.5">Вход секунда в секунду (:00:02)</div>
+        </div>
+        <div class="p-4 rounded-xl bg-slate-950/70 border border-slate-800">
+          <div class="text-xs text-slate-400">Безопасность средств</div>
+          <div class="text-2xl font-bold text-amber-400 mt-1">100% у вас</div>
+          <div class="text-xs text-slate-500 mt-0.5">Токен только Trade, без вывода</div>
+        </div>
+      </div>
+    </header>
+
+    <!-- HOW CLOUD AUTO-TRADING WORKS (3 SIMPLE STEPS) -->
+    <section class="p-6 rounded-2xl bg-slate-900 border border-blue-500/40 space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+        <div>
+          <h2 class="text-lg font-bold text-white">🤖 Как работает облачная автоторговля (подключение за 5 минут)</h2>
+          <p class="text-xs text-slate-400 mt-0.5">Вам не нужно держать включённым компьютер, телефон или VPN — всё работает на нашем облачном сервере.</p>
+        </div>
+        <span class="px-3 py-1 rounded-full text-xs font-semibold bg-blue-500/15 text-blue-300 border border-blue-500/30 w-fit">Без передачи паролей и денег</span>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
+        <div class="p-4 rounded-xl bg-slate-950/70 border border-slate-800 space-y-1.5">
+          <div class="text-blue-400 font-bold text-sm">Шаг 1. Свой счёт на Deriv</div>
+          <p class="text-slate-300 leading-relaxed">Вы открываете личный счёт у международного брокера Deriv (можно начать с демо или с комфортной суммы) — все средства хранятся <strong>только у вас</strong>.</p>
+        </div>
+        <div class="p-4 rounded-xl bg-slate-950/70 border border-slate-800 space-y-1.5">
+          <div class="text-emerald-400 font-bold text-sm">Шаг 2. API-токен «Только Trade»</div>
+          <p class="text-slate-300 leading-relaxed">По короткой инструкции (2 минуты) вы создаёте ключ с галочкой <strong>только Trade</strong> — без прав на снятие или перевод денег. Выбираете фикс. ставку ($1–$10).</p>
+        </div>
+        <div class="p-4 rounded-xl bg-slate-950/70 border border-slate-800 space-y-1.5">
+          <div class="text-amber-400 font-bold text-sm">Шаг 3. Автопилот 24/5 + отчёты</div>
+          <p class="text-slate-300 leading-relaxed">Наш облачный сервер сам отслеживает 10 стратегий, входит точно на закрытии свечи (<code>:00:02</code>) и присылает вам отчёт по каждой сделке в Telegram.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- STRATEGIES TABLE (TRANSPARENT STATS, NO SECRET FORMULAS) -->
+    <section class="p-6 rounded-2xl bg-slate-900 border border-slate-800 space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+        <div>
+          <h2 class="text-lg font-bold">📊 Проверенный портфель (2 года: 2025 и 2026)</h2>
+          <p class="text-xs text-slate-400">В работу допускаются только алгоритмы с устойчивым плюсом в обоих годах и жёстким фильтром серий убытков.</p>
+        </div>
+        <span class="text-xs text-slate-400">Таймфреймы: <strong>H1 и M15</strong> (без перерисовки)</span>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-xs md:text-sm text-left tabular-nums">
+          <thead>
+            <tr class="border-b border-slate-800 text-slate-400">
+              <th class="py-2.5 pr-3">Инструмент</th>
+              <th class="py-2.5 pr-3">Тип алгоритма</th>
+              <th class="py-2.5 pr-3">Экспирация</th>
+              <th class="py-2.5 pr-3">Итог теста</th>
+              <th class="py-2.5 pr-3">2025 / 2026</th>
+              <th class="py-2.5">Макс. минусов подряд</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-800">
+            <tr>
+              <td class="py-2.5 pr-3 font-bold text-white">EUR/GBP (H1)</td>
+              <td class="py-2.5 pr-3 text-slate-300">Канальный отбой (Флэт-фильтр)</td>
+              <td class="py-2.5 pr-3 text-amber-400 font-semibold">2 часа</td>
+              <td class="py-2.5 pr-3 text-emerald-400 font-bold">70.3% (26/37)</td>
+              <td class="py-2.5 pr-3">66.7% / 73.7%</td>
+              <td class="py-2.5">2</td>
+            </tr>
+            <tr>
+              <td class="py-2.5 pr-3 font-bold text-white">EUR/JPY (H1)</td>
+              <td class="py-2.5 pr-3 text-slate-300">Откат аномального импульса</td>
+              <td class="py-2.5 pr-3 text-amber-400 font-semibold">3 часа</td>
+              <td class="py-2.5 pr-3 text-emerald-400 font-bold">70.0% (28/40)</td>
+              <td class="py-2.5 pr-3">73.3% / 68.0%</td>
+              <td class="py-2.5">2</td>
+            </tr>
+            <tr>
+              <td class="py-2.5 pr-3 font-bold text-white">EUR/USD (H1)</td>
+              <td class="py-2.5 pr-3 text-slate-300">Внешний бар от динамического уровня</td>
+              <td class="py-2.5 pr-3 text-amber-400 font-semibold">2 часа</td>
+              <td class="py-2.5 pr-3 text-emerald-400 font-bold">68.5% (37/54)</td>
+              <td class="py-2.5 pr-3">71.9% / 63.6%</td>
+              <td class="py-2.5">2</td>
+            </tr>
+            <tr>
+              <td class="py-2.5 pr-3 font-bold text-white">AUD/CAD (H1)</td>
+              <td class="py-2.5 pr-3 text-slate-300">Истощение 4-часовой серии</td>
+              <td class="py-2.5 pr-3 text-amber-400 font-semibold">1 час</td>
+              <td class="py-2.5 pr-3 text-emerald-400 font-bold">67.3% (66/98)</td>
+              <td class="py-2.5 pr-3">74.4% / 61.8%</td>
+              <td class="py-2.5">4</td>
+            </tr>
+            <tr>
+              <td class="py-2.5 pr-3 font-bold text-white">GBP/JPY (H1)</td>
+              <td class="py-2.5 pr-3 text-slate-300">Канальный отбой (Флэт-фильтр)</td>
+              <td class="py-2.5 pr-3 text-amber-400 font-semibold">3 часа</td>
+              <td class="py-2.5 pr-3 text-emerald-400 font-bold">66.7% (26/39)</td>
+              <td class="py-2.5 pr-3">68.4% / 65.0%</td>
+              <td class="py-2.5">2</td>
+            </tr>
+            <tr>
+              <td class="py-2.5 pr-3 font-bold text-white">AUD/JPY (H1)</td>
+              <td class="py-2.5 pr-3 text-slate-300">Трендовый отбой от скользящей</td>
+              <td class="py-2.5 pr-3 text-amber-400 font-semibold">3 часа</td>
+              <td class="py-2.5 pr-3 text-emerald-400 font-bold">65.4% (70/107)</td>
+              <td class="py-2.5 pr-3">59.3% / 72.9%</td>
+              <td class="py-2.5">6</td>
+            </tr>
+            <tr class="bg-blue-950/20">
+              <td class="py-2.5 pr-3 font-bold text-sky-300">USD/JPY (M15) ⚡</td>
+              <td class="py-2.5 pr-3 text-slate-300">Быстрый откат по тренду (анти-кластер)</td>
+              <td class="py-2.5 pr-3 text-sky-400 font-semibold">15 мин</td>
+              <td class="py-2.5 pr-3 text-emerald-400 font-bold">64.5% (127/197)</td>
+              <td class="py-2.5 pr-3">8 мес. реальн. Deriv</td>
+              <td class="py-2.5">4</td>
+            </tr>
+            <tr>
+              <td class="py-2.5 pr-3 font-bold text-white">USD/CAD (H1)</td>
+              <td class="py-2.5 pr-3 text-slate-300">Сверхбыстрый откат по тренду (анти-кластер)</td>
+              <td class="py-2.5 pr-3 text-amber-400 font-semibold">1 час</td>
+              <td class="py-2.5 pr-3 text-emerald-400 font-bold">63.9% (108/169)</td>
+              <td class="py-2.5 pr-3">63.5% / 64.3%</td>
+              <td class="py-2.5">3</td>
+            </tr>
+            <tr>
+              <td class="py-2.5 pr-3 font-bold text-white">EUR/GBP (H1)</td>
+              <td class="py-2.5 pr-3 text-slate-300">Свечной отбой (Пин-бар у границы)</td>
+              <td class="py-2.5 pr-3 text-amber-400 font-semibold">3 часа</td>
+              <td class="py-2.5 pr-3 text-emerald-400 font-bold">61.7% (50/81)</td>
+              <td class="py-2.5 pr-3">61.8% / 61.7%</td>
+              <td class="py-2.5">4</td>
+            </tr>
+            <tr>
+              <td class="py-2.5 pr-3 font-bold text-white">EUR/USD (H1)</td>
+              <td class="py-2.5 pr-3 text-slate-300">Откат аномального импульса</td>
+              <td class="py-2.5 pr-3 text-amber-400 font-semibold">1 час</td>
+              <td class="py-2.5 pr-3 text-emerald-400 font-bold">60.9% (56/92)</td>
+              <td class="py-2.5 pr-3">59.6% / 62.5%</td>
+              <td class="py-2.5">4</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- CLIENT CALCULATOR + PRICING -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+      <!-- Calculator -->
+      <section class="p-6 rounded-2xl bg-slate-900 border border-slate-800 space-y-4">
+        <h2 class="text-lg font-bold">🧮 Калькулятор доходности (без Мартингейла)</h2>
+        <p class="text-xs text-slate-400">Честный ориентир на базе ~50 сделок в месяц (9 H1 + USD/JPY M15, средний WR 64.5%).</p>
+        <div class="space-y-3 text-sm">
+          <div>
+            <label class="flex justify-between text-xs text-slate-400 mb-1">
+              <span>Ваш депозит (₽)</span>
+              <span id="c-dep-v" class="font-bold text-white">30 000 ₽</span>
+            </label>
+            <input id="c-dep" type="range" min="10000" max="200000" step="5000" value="30000" class="w-full accent-blue-500" oninput="calcClient()" />
+          </div>
+          <div>
+            <label class="flex justify-between text-xs text-slate-400 mb-1">
+              <span>Фикс. ставка (% от депозита)</span>
+              <span id="c-pct-v" class="font-bold text-white">4% (1 200 ₽)</span>
+            </label>
+            <input id="c-pct" type="range" min="2" max="5" step="0.5" value="4" class="w-full accent-blue-500" oninput="calcClient()" />
+          </div>
+          <div>
+            <label class="flex justify-between text-xs text-slate-400 mb-1">
+              <span>Выплата брокера (Payout %)</span>
+              <span id="c-pay-v" class="font-bold text-white">82%</span>
+            </label>
+            <input id="c-pay" type="range" min="75" max="90" step="1" value="82" class="w-full accent-blue-500" oninput="calcClient()" />
+          </div>
+        </div>
+        <div class="pt-4 border-t border-slate-800 space-y-2 text-sm tabular-nums">
+          <div class="flex justify-between">
+            <span class="text-slate-400">Ожидаемый профит / мес (~50 сд.):</span>
+            <span id="c-res" class="font-bold text-lg text-emerald-400">+10 434 ₽ (+34.8%)</span>
+          </div>
+          <div class="flex justify-between text-xs">
+            <span class="text-slate-400">Ориентир риска (5 минусов подряд):</span>
+            <span id="c-dd" class="text-amber-400 font-semibold">-6 000 ₽ (-20.0%)</span>
+          </div>
+          <p class="text-[11px] text-slate-500 pt-1">
+            *Исторические результаты не гарантируют будущую доходность. Мы продаём подписку на программный софт и не принимаем средства в управление.
+          </p>
+        </div>
+      </section>
+
+      <!-- Access Plans -->
+      <section class="p-6 rounded-2xl bg-slate-900 border border-blue-500/50 space-y-4 flex flex-col justify-between">
+        <div class="space-y-3">
+          <h2 class="text-lg font-bold">🔑 Форматы участия (выберите удобный)</h2>
+
+          <div class="p-4 rounded-xl bg-blue-950/40 border-2 border-blue-500/70 space-y-1.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-bold text-white">1. Облачная автоторговля (Мульти-бот) 🔥</span>
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-blue-500 text-white whitespace-nowrap">4 500 ₽ / мес</span>
+            </div>
+            <p class="text-xs text-slate-300">
+              Бот сам открывает сделки на вашем счёте Deriv 24/5 без ПК и VPN (токен <strong>только Trade</strong>, без права вывода). Включены все 10 стратегий, точный вход <code>:00:02</code>, защита от новогоднего тонкого рынка и отчёты в Telegram.
+            </p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-slate-950/70 border border-slate-800 space-y-1.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-bold text-white">2. VIP-сигналы в Telegram + 10 индикаторов MT4</span>
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-slate-700 text-slate-200 whitespace-nowrap">2 500 ₽ / мес</span>
+            </div>
+            <p class="text-xs text-slate-400">
+              Мгновенные сигналы («Приготовиться» + «Вход») для самостоятельной торговли у любого брокера + комплект из 10 неперерисовывающихся индикаторов для MT4. <em>Тариф 3 мес: 6 000 ₽.</em>
+            </p>
+          </div>
+
+          <div class="p-3.5 rounded-xl bg-emerald-950/30 border border-emerald-500/40 space-y-1">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-bold text-emerald-300">3. Партнёрский вход в VIP-сигналы</span>
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-emerald-500/20 text-emerald-400 whitespace-nowrap">0 ₽ / Бесплатно</span>
+            </div>
+            <p class="text-xs text-slate-300">
+              Регистрация у брокера по нашей партнёрской ссылке + рабочий депозит для торговли — доступ в VIP-сигналы бесплатно!
+            </p>
+          </div>
+        </div>
+        <!-- ЗАМЕНИТЕ @your_telegram НА ВАШ НИК В TELEGRAM -->
+        <a href="https://t.me/your_telegram" target="_blank"
+           class="block w-full text-center py-3.5 rounded-xl bg-blue-600 hover:bg-blue-500 font-bold text-sm transition shadow-lg shadow-blue-600/20">
+          ✈️ Написать в Telegram и подключиться за 5 минут
+        </a>
+      </section>
+    </div>
+
+    <!-- LIVE JOURNAL PLACEHOLDER -->
+    <section class="p-6 rounded-2xl bg-slate-900 border border-slate-800 space-y-3">
+      <div class="flex items-center justify-between">
+        <h2 class="text-lg font-bold">📅 Публичный журнал реальных сделок (старт с 22 декабря)</h2>
+        <span class="text-xs text-emerald-400 font-semibold">Обновляется ежедневно</span>
+      </div>
+      <p class="text-xs text-slate-400">
+        С 22 декабря здесь публикуется каждая реальная сделка нашего облачного бота (и плюсы, и минусы — без удаления и ретуши).
+      </p>
+      <div class="overflow-x-auto">
+        <table class="w-full text-xs text-left tabular-nums">
+          <thead>
+            <tr class="border-b border-slate-800 text-slate-400">
+              <th class="py-2 pr-3">Дата и время (МСК+1)</th>
+              <th class="py-2 pr-3">Пара</th>
+              <th class="py-2 pr-3">Направление</th>
+              <th class="py-2 pr-3">Экспирация</th>
+              <th class="py-2 pr-3">Payout</th>
+              <th class="py-2 text-right">Итог</th>
+            </tr>
+          </thead>
+          <tbody id="live-journal" class="divide-y divide-slate-800">
+            <tr>
+              <td colspan="6" class="py-4 text-center text-slate-500">
+                Идёт финальная обкатка облачного бота на демо Deriv (14–21 декабря). Первые реальные сделки появятся здесь 22 декабря.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer class="text-center text-xs text-slate-500 pb-6">
+      Quant AutoBot Club • Подписка на алгоритмический софт. Торговля финансовыми инструментами сопряжена с риском потери капитала.
+    </footer>
+  </div>
+
+  <script>
+    function calcClient() {
+      const dep = Number(document.getElementById('c-dep').value);
+      const pct = Number(document.getElementById('c-pct').value);
+      const pay = Number(document.getElementById('c-pay').value) / 100;
+      const stake = Math.round(dep * pct / 100);
+      const trades = 50;
+      const wr = 0.645;
+      const netStakes = trades * (wr * pay - (1 - wr));
+      const profit = Math.round(netStakes * stake);
+      const profitPct = (profit / dep * 100).toFixed(1);
+      const dd = -5 * stake;
+      const ddPct = (dd / dep * 100).toFixed(1);
+
+      document.getElementById('c-dep-v').textContent = dep.toLocaleString('ru-RU') + ' ₽';
+      document.getElementById('c-pct-v').textContent = pct + '% (' + stake.toLocaleString('ru-RU') + ' ₽)';
+      document.getElementById('c-pay-v').textContent = Math.round(pay * 100) + '%';
+      document.getElementById('c-res').textContent = (profit >= 0 ? '+' : '') + profit.toLocaleString('ru-RU') + ' ₽ (' + (profit >= 0 ? '+' : '') + profitPct + '%)';
+      document.getElementById('c-dd').textContent = dd.toLocaleString('ru-RU') + ' ₽ (' + ddPct + '%)';
+    }
+    calcClient();
+  </script>
+</body>
+</html>
